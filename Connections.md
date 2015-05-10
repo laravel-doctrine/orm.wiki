@@ -1,6 +1,6 @@
 ### Default setup
 
-Out of the box the database connections configured in `database.php` config are supported (mysql, sqlite, pqsql, sqlsrv). 
+Out of the box the database connections configured in `database.php` config are supported (`mysql`, `sqlite`, `pqsql`, `sqlsrv`). 
 By simply changing the `database.default` setting you swap the database connection for Doctrine as well.
 The additional settings per connection are applied by default.
 
