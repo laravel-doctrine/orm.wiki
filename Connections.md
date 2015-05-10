@@ -16,6 +16,8 @@ ConnectionManager::extend('mysql', function() {
 });
 ```
 
+You can find the available connection parameters inside the Doctrine documentation: http://doctrine-dbal.readthedocs.org/en/latest/reference/configuration.html
+
 ### Adding custom connections
 
 You can easily add custom connections:
