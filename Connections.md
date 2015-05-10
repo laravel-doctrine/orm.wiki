@@ -41,3 +41,5 @@ Or you can pass the class as string. This class should implement `Connection` as
 ```php
 ConnectionManager::extend('pdo_oci', 'OciConnection');
 ```
+
+Now you can set `database.default` setting to `pdo_oci` to use this connection.
