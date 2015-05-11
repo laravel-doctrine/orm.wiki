@@ -1,6 +1,6 @@
 ### Default setup
 
-Doctrine offers query, result and meta data caching. To utilise these, you should set a `cache.default` provider.
+Doctrine offers query, result and meta data caching. To utilise these, you should set a provider.
 
 Out of the box the cache stores configured in `cache.php` config (except database cache) are supported (`acp`, `array`, `file`, `memcached`, `redis`). 
 By simply changing the `cache.default` setting you swap the cache store for Doctrine as well.
