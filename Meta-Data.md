@@ -23,7 +23,7 @@ MetaDataManager::extend('annotations', function(Doctrine\ORM\Configuration $driv
 
 ### Adding custom meta data configurations
 
-You can easily add custom meta data configurations:
+You can easily add custom meta data configurations, this should implement `Doctrine\ORM\Configuration`
 ```php
 MetaDataManager::extend('custom', function() {
     return Setup::createAnnotationMetadataConfiguration([
@@ -33,12 +33,7 @@ MetaDataManager::extend('custom', function() {
 });
 ```
 
-Alternativly you can extend using a class
+Alternatively you can extend using a class, this should implement `Brouwers\LaravelDoctrine\Configuration\MetaData\MetaData`
 ```php
-MetaDataManager::extend('custom', function() {
-    return Setup::createAnnotationMetadataConfiguration([
-        app_path(),
-        // more settings
-    ]);
-});
+MetaDataManager::extend('custom', CustomMetaData::class);
 ```
