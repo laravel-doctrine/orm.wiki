@@ -14,7 +14,7 @@ This package supports Doctrine yml meta data and can be enabled inside the confi
 
 You can extend existing meta data configurations
 ```php
-MetaDataManager::extend('annotations', function($driver) {
+MetaDataManager::extend('annotations', function(Doctrine\ORM\Configuration $driver) {
     $driver->setAutoGenerateProxyClasses(true);
 
     return $driver;
@@ -24,6 +24,16 @@ MetaDataManager::extend('annotations', function($driver) {
 ### Adding custom meta data configurations
 
 You can easily add custom meta data configurations:
+```php
+MetaDataManager::extend('custom', function() {
+    return Setup::createAnnotationMetadataConfiguration([
+        app_path(),
+        // more settings
+    ]);
+});
+```
+
+Alternativly you can extend using a class
 ```php
 MetaDataManager::extend('custom', function() {
     return Setup::createAnnotationMetadataConfiguration([
