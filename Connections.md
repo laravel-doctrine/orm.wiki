@@ -8,14 +8,12 @@ The additional settings per connection are applied by default.
 
 You can extend existing connections and return a custom array of settings 
 ```php
-ConnectionManager::extend('mysql', function($driver) {
+ConnectionManager::extend('mysql', function($connection) {
 
-   // $driver holds the original settings array
+   // $connection holds the original settings array
+   $connection['dbname'] = 'new_dbname';
 
-    return [
-        'driver' => 'pdo_mysql',
-        // more settings
-    ];
+   return $connection;
 });
 ```
 
