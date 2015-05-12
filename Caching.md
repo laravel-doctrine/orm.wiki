@@ -10,8 +10,7 @@ The additional settings per connection are applied by default.
 
 You can extend existing cache providers
 ```php
-CacheManager::extend('redis', function(Brouwers\LaravelDoctrine\Configuration\Cache\RedisCacheProvider $driver) {
-    $redis = $driver->getCache();
+CacheManager::extend('redis', function(Doctrine\Common\Cache\RedisCache $driver) {
     // Do stuff with redis
 });
 ```
@@ -32,14 +31,7 @@ CacheManager::extend('memcache', function() {
 });
 ```
 
-Alternatively you can return a class. This class should implement `Brouwers\LaravelDoctrine\Configuration\Cache\Cache`. Inside the `configure()` method you have to return an instance of `Doctrine\Common\Cache\Cache`
-```php
-CacheManager::extend('memcache', function() {
-    return new MemcacheCacheProvider();
-});
-```
-
-Or you can pass the class as string. This class should implement `Cache` as well.
+Or you can pass the class as string. This class should implement `Brouwers\LaravelDoctrine\Configuration\Cache\CacheProvider`.
 ```php
 CacheManager::extend('memcache', 'MemcacheCacheProvider');
 ```
