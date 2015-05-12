@@ -8,7 +8,10 @@ The additional settings per connection are applied by default.
 
 You can extend existing connections and return a custom array of settings 
 ```php
-ConnectionManager::extend('mysql', function() {
+ConnectionManager::extend('mysql', function($driver) {
+
+   // $driver holds the original settings array
+
     return [
         'driver' => 'pdo_mysql',
         // more settings
@@ -30,16 +33,7 @@ ConnectionManager::extend('pdo_oci', function() {
 });
 ```
 
-Alternatively you can return a class. This class should implement `Brouwers\LaravelDoctrine\Configuration\Connections\Connection`
-```php
-ConnectionManager::extend('pdo_oci', function() {
-    return new OciConnection([
-        'host' => 'host'
-    ]);
-});
-```
-
-Or you can pass the class as string. This class should implement `Connection` as well.
+Or you can pass the class as string. This class should implement `Brouwers\LaravelDoctrine\Configuration\Connections\Connection`.
 ```php
 ConnectionManager::extend('pdo_oci', 'OciConnection');
 ```
