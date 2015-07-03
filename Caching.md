@@ -6,9 +6,10 @@ Out of the box the cache stores configured in `cache.php` config (except databas
 By simply changing the `cache.default` setting you swap the cache store for Doctrine as well.
 The additional settings per connection are applied by default.
 
-### Extending cache providers
+### Extending the resolved driver
 
-You can extend existing cache providers
+The closure gets fired when the selected driver is resolved. 
+
 ```php
 CacheManager::extend('redis', function(Doctrine\Common\Cache\RedisCache $driver) {
     // Do stuff with redis
