@@ -10,14 +10,13 @@ This package supports Doctrine xml meta data and can be enabled inside the confi
 
 This package supports Doctrine yml meta data and can be enabled inside the config. 
 
-### Extending meta data
+### Extending the resolved driver
 
-You can extend existing meta data configurations
+The closure gets fired when the selected driver is resolved. 
+
 ```php
-MetaDataManager::extend('annotations', function(Doctrine\ORM\Configuration $driver) {
+MetaDataManager::resolved(function(Doctrine\ORM\Configuration $driver) {
     $driver->setAutoGenerateProxyClasses(true);
-
-    return $driver;
 });
 ```
 
