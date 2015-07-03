@@ -1,5 +1,6 @@
-Welcome to the Laravel-Doctrine wiki!
-
-* [Connections](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Connections)
-* [Meta Data](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Meta-Data)
-* [Caching](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Caching)
+1. [Installation](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Installation)
+2. [Basics](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Basics)
+3. [Configuration](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Configuration)
+  * [Connections](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Connections)
+  * [Meta Data](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Meta-Data)
+  * [Caching](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Caching)
