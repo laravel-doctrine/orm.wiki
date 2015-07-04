@@ -11,6 +11,7 @@
   3. [EntityManager](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/EntityManager)
   4. [Multiple Connections](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Multiple-Connections)
   5. [Repositories](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Repositories)
+  6. [Console Commands](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Console-Commands)
 3. [Configuration](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Configuration)
   1. [Connections](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Connections)
   2. [Meta Data](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Meta-Data-Configuration)
