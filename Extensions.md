@@ -1,0 +1,6 @@
+  1. [Authentication](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Authentication)
+  2. [Softdeletes](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Softdeletes)
+  3. [Timestamps](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Timestamps)
+  4. [Table Prefixing](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Table-Prefixing)
+  5. [DoctrineExtensions](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/DoctrineExtensions)
+  6. [Writing your own extensions](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Writing-your-own-extensions)
