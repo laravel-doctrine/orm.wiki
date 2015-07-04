@@ -1,0 +1,42 @@
+Laravel offers an amazing Auth system out of the box. http://laravel.com/docs/5.1/authentication
+
+Of course we don't want to loose those abilities in our applications. This packages supplies a UserProvider for Doctrine.
+
+Start with changing the driver to `doctrine` in `config/auth.php`
+
+```
+'driver' => 'doctrine',
+```
+
+Your `User` entity has to implement `Illuminate\Contracts\Auth\Authenticatable`. You can import `Brouwers\LaravelDoctrine\Auth\Authenticatable` as trait to have a bit of a short cut.
+
+```php
+<?php
+
+use Doctrine\ORM\Mapping as ORM;
+use Brouwers\LaravelDoctrine\Auth\Authenticatable;
+use Illuminate\Contracts\Auth\Authenticatable as AuthenticatableContract;
+
+/**
+ * @ORM\Entity
+ * @ORM\Table(name="users")
+ */
+class User implements AuthenticatableContract
+{
+   use Authenticatable;
+
+    /**
+     * @ORM\Id
+     * @ORM\GeneratedValue
+     * @ORM\Column(type="integer")
+     */
+    protected $id;
+
+    /**
+     * @ORM\Column(type="string")
+     */
+    protected $email;
+}
+```
+
+You can login with Doctrine entities now.
