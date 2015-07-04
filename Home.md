@@ -14,3 +14,10 @@
   1. [Connections](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Connections)
   2. [Meta Data](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Meta-Data-Configuration)
   3. [Caching](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Caching)
+4. Extensions
+  1. Authentication
+  2. Softdeletes
+  3. Timestamps
+  4. Table prefixing
+  5. DoctrineExtensions
+  6. Writing your own extensions
