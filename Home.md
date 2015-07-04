@@ -1,5 +1,8 @@
 1. [Installation](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Installation)
 2. [Basics](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Basics)
+  * [Quick Start](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Quick-Start)
+  * [Meta Data](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Basics-Meta-Data)
+  * [EntityManager](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/EntityManager)
 3. [Configuration](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Configuration)
   * [Connections](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Connections)
   * [Meta Data](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Meta-Data)
