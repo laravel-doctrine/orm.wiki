@@ -10,7 +10,7 @@ EntityManager::persist($article);
 EntityManager::flush();
 ```
 Unlike Eloquent, Doctrine is not an Active Record pattern, but a Data Mapper pattern. Every Active Record model extends a base class (with all the database logic), which has a lot of overhead and dramatically slows down your application with thousands or millions of records.
-Doctrine entities don't extend any class. The domain/business logic is completely separated from the persistence logic. 
+Doctrine entities don't extend any class, they are just regular PHP classes with properties and getters and setters. The domain/business logic is completely separated from the persistence logic. 
 This means we have to tell Doctrine how it should map the columns from the database to our Entity class. In this example we are using annotations. Other possiblities are yaml, xml or php array's.
 The `Article` entity used in the example above looks like this.
 
