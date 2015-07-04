@@ -22,7 +22,7 @@ app('Doctrine\ORM\EntityManagerInterface');
 ```php
 <?php
 
-use Doctrine\ORM\EntityManagerInterface
+use Doctrine\ORM\EntityManagerInterface;
 
 class ExampleController extends Controller
 {
@@ -31,6 +31,24 @@ class ExampleController extends Controller
     public function __construct(EntityManagerInterface $em)
     {
         $this->em = $em;
+    }
+}
+```
+
+### Multiple connections
+
+If you are using multiple connections `EntityManagerInterface` will return the default connection. If you want to have control over which EnityManager you want, you'll have to inject `Doctrine\Common\Persistence\ManagerRegistry`
+
+```php
+use Doctrine\Common\Persistence\ManagerRegistry;
+
+class ExampleController extends Controller
+{
+    protected $em;
+
+    public function __construct(ManagerRegistry $em)
+    {
+        $this->em = $em->getManager('otherConnection');
     }
 }
 ```
