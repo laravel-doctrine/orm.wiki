@@ -88,7 +88,7 @@ If you want to add easy pagination, you can add the `Brouwers\LaravelDoctrine\Pa
 If you want to add pagination to your custom queries, you will have to pass the query object through `paginate()`
 
 ```php
-public function paginateAll($perPage = 15, $pageName = 'page')
+public function paginateAllPublishedArticles($perPage = 15, $pageName = 'page')
 {
     $builder = $this->createQueryBuilder('o');
     $builder->where('o.status = 1');
