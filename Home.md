@@ -1,6 +1,6 @@
 1. [Installation](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Installation)
 2. [Basics](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Basics)
-  I. [Entities](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Entities)
+  1. [Entities](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Entities)
   II. [Meta Data](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Meta-Data)
       * [Annotations](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Meta-Data)
       * [YAML](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Meta-Data)
