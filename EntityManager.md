@@ -53,9 +53,9 @@ class ExampleController extends Controller
 }
 ```
 
-> Note: for making the examples more expressive, we will use the facade. However I do recommend to leverage dependency injection as much as possible.
-
 ## Finding entities
+
+> Note: for making the examples more expressive, we will use the facade. However I do recommend to leverage dependency injection as much as possible. This makes mocking the EntityManager in your tests a lot easier.
 
 Entities are objects with identity. Their identity has a conceptual meaning inside your domain. In a CMS application each article has a unique id. You can uniquely identify each article by that id.
 
