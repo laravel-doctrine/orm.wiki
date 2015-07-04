@@ -9,3 +9,4 @@
 3. [EntityManager](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/EntityManager)
 4. [Multiple Connections](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Multiple-Connections)
 5. [Repositories](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Repositories)
+6. [Console Commands](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Console-Commands)
