@@ -82,7 +82,8 @@ By passing the entity through the `persist` method of the EntityManager, that en
 
 ```php
 $article = new Article;
-$article->setTitle('Let's learn about persisting');
+$article->setTitle('Let\'s learn about persisting');
+
 EntityManager::persist($article);
 EntityManager::flush();
 ```
