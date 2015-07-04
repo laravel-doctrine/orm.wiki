@@ -21,5 +21,6 @@ class Article
 {
     use Softdeletes;
 }
+```
 
 More information about this extension: https://github.com/Atlantic18/DoctrineExtensions/blob/master/doc/softdeleteable.md
