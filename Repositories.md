@@ -32,6 +32,7 @@ Now we have to bind the concrete implementation to the interface. We can use Lar
 In one of your ServiceProviders:
 
 ```php
+<?php
 
 use Doctrine\ORM\Mapping\ClassMetadata;
 
