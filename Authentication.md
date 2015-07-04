@@ -44,6 +44,7 @@ You can login with Doctrine entities now.
 ## Password reminders
 
 If you want to use the Password reminder functionality, you will have to swap the PasswordResetServiceProvider in `config/app.php` by `Brouwers\LaravelDoctrine\Auth\Passwords\PasswordResetServiceProvider`.
+
 Your entity will have to implement `Illuminate\Contracts\Auth\CanResetPassword`. This package supplies a `Brouwers\LaravelDoctrine\Auth\CanResetPassword` trait to make thing easier.
 
 `getEmailForPasswordReset` does assume you have a `$email` property in your class. If this is different in your application, it's better not to use the trait.
