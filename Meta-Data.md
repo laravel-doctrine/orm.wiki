@@ -66,7 +66,33 @@ App\Article:
 ```
 
 More about the YAML driver: http://doctrine-orm.readthedocs.org/en/latest/reference/yaml-mapping.html
+
 ### XML
+
+Another option is to leverage XML mappings. Just like YAML it's better to change the meta data paths to something like `config_path('mappings')`.
+
+```xml
+// App.Article.dcm.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<doctrine-mapping xmlns="http://doctrine-project.org/schemas/orm/doctrine-mapping"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://doctrine-project.org/schemas/orm/doctrine-mapping
+                          http://raw.github.com/doctrine/doctrine2/master/doctrine-mapping.xsd">
+
+    <entity name="App\Article" table="articles">
+
+        <id name="id" type="integer" column="id">
+            <generator strategy="AUTO"/>
+            <sequence-generator sequence-name="tablename_seq" allocation-size="100" initial-value="1" />
+        </id>
+
+        <field name="title" column="title" type="string" />
+    </entity>
+
+</doctrine-mapping>
+```
+
+More information about XML mappings: http://doctrine-orm.readthedocs.org/en/latest/reference/xml-mapping.html
 
 ### Config files
 
