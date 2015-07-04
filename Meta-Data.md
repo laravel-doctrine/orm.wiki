@@ -46,8 +46,26 @@ class Article
 
 More about the annotation driver: http://doctrine-orm.readthedocs.org/en/latest/reference/annotations-reference.html#
 
-### Yaml
+### YAML
 
+If you prefer Yaml, you can easily switch the meta driver to `yaml`. It's better to change the meta data paths to something like `config_path('mappings')` instead of adding them all to the `app` folder.
+
+```yaml
+# App.Article.dcm.yml
+App\Article:
+  type: entity
+  table: articles
+  id:
+    id:
+      type: integer
+      generator:
+        strategy: AUTO
+  fields:
+    title:
+      type: string
+```
+
+More about the YAML driver: http://doctrine-orm.readthedocs.org/en/latest/reference/yaml-mapping.html
 ### XML
 
 ### Config files
