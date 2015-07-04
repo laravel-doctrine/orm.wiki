@@ -14,6 +14,9 @@ Doctrine entities don't extend any class, they are just regular PHP classes with
 
 The domain/business logic is completely separated from the persistence logic. 
 This means we have to tell Doctrine how it should map the columns from the database to our Entity class. In this example we are using annotations. Other possiblities are yaml, xml or php array's.
+
+Entities are objects with identity. Their identity has a conceptual meaning inside your domain. In a CMS application each article has a unique id. You can uniquely identify each article by that id.
+
 The `Article` entity used in the example above looks like this.
 
 ```php
