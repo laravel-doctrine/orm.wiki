@@ -120,26 +120,6 @@ return [
 ];
 ```
 
-### PHP Files
-
-Alternatively you can take a even simpeler approach. If you change the driver setting to `php` it will expect to find mapping files in the folders you indicate. For example use `config_path('mappings')`
-
-```php
-<?php
-// config/mappings/App.Article.php
-
-$metadata->mapField(array(
-   'id'        => true,
-   'fieldName' => 'id',
-   'type'      => 'integer'
-));
-
-$metadata->mapField(array(
-   'fieldName' => 'title',
-   'type'      => 'string'
-));
-```
-
 ### Static PHP
 
 When you change the meta data driver setting to `static_php`, your entities will expect a `loadMetadata` method.
