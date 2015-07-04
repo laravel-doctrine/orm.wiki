@@ -6,5 +6,5 @@
   * [Repositories](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Repositories)
 3. [Configuration](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Configuration)
   * [Connections](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Connections)
-  * [Meta Data](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Meta-Data)
+  * [Meta Data](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Meta-Data-Configuration)
   * [Caching](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Caching)
