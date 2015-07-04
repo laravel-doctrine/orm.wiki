@@ -1,0 +1,1 @@
+In this chapter we will cover the basics, like Entities, annotations and the EntityManager.
