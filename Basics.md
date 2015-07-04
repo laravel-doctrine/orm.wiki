@@ -7,4 +7,5 @@
     5. [PHP files](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Meta-Data#php-files)
     6. [StaticPHP](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Meta-Data#static-php)
 3. [EntityManager](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/EntityManager)
-4. [Repositories](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Repositories)
+4. [Multiple Connections](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Multiple-Connections)
+5. [Repositories](https://github.com/patrickbrouwers/Laravel-Doctrine/wiki/Repositories)
