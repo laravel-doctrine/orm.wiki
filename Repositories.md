@@ -78,3 +78,21 @@ class ExampleController extends Controller
 More about the EntityRepository: http://www.doctrine-project.org/api/orm/2.5/class-Doctrine.ORM.EntityRepository.html
 
 Learning more about the Repository Pattern: http://shawnmc.cool/the-repository-pattern
+
+### Pagination
+
+If you want to add easy pagination, you can add the `Brouwers\LaravelDoctrine\Pagination\Paginatable` trait to your repository. It offers two methods `paginateAll($perPage = 15, $pageName = 'page')` and `paginate($query, $perPage, $pageName = 'page', $fetchJoinCollection = true)`.
+
+`paginateAll` will work out of the box, and will return all (if not softdelete enabled) entities inside Laravel's `LengthAwarePaginator`.
+
+If you want to add pagination to your custom queries, you will have to pass the query object through `paginate()`
+
+```php
+public function paginateAll($perPage = 15, $pageName = 'page')
+{
+    $builder = $this->createQueryBuilder('o');
+    $builder->where('o.status = 1');
+
+    return $this->paginate($builder->getQuery(), $perPage, $pageName);
+}
+```
