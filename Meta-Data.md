@@ -96,6 +96,30 @@ More information about XML mappings: http://doctrine-orm.readthedocs.org/en/late
 
 ### Config files
 
+This package adds another option, which leverages Laravel's config system. You could for example create a `config/mappings.php` file and set that inside the `mapping_file` setting.
+The array structure is almost identical to the YAML one:
+
+```php
+<?php
+return [
+    'App\Article' => [
+        'type'   => 'entity',
+        'table'  => 'articles',
+        'id'     => [
+            'id' => [
+                'type'     => 'integer',
+                'strategy' => 'identity'
+            ],
+        ],
+        'fields' => [
+            'title' => [
+                'type' => 'string'
+            ]
+        ]
+    ]
+];
+```
+
 ### PHP Files
 
 Alternatively you can take a even simpeler approach. If you change the driver setting to `php` it will expect to find mapping files in the folders you indicate. For example use `config_path('mappings')`
