@@ -2,4 +2,4 @@ You can use multiple Doctrine entity managers or connections. This is necessary 
 
 The default manager is configured in `doctrine.managers`. This one will get used when you use the `EntityManager` directly. You can add more managers to this array.
 
-In your application you can inject `Doctrine\Common\Persistence\ManagerRegistry`. This will hold all entity managers. `ManagerRegistry@getManager()` will return the default manager. By passing through the manager name, you will get the connection you want. Alternatively you can use `getManagerForClass($entityName)` to get a manager which is suitable for that entity.
+In your application you can inject `Doctrine\Common\Persistence\ManagerRegistry`. This holds all entity managers. `ManagerRegistry@getManager()` will return the default manager. By passing through the manager name, you will get the connection you want. Alternatively you can use `getManagerForClass($entityName)` to get a manager which is suitable for that entity.
