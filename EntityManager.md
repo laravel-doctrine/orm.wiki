@@ -81,8 +81,6 @@ By passing the entity through the `persist` method of the EntityManager, that en
 > Note: `persist()` doesn't do any `INSERT` queries.
 
 ```php
-<?php
-
 $article = new Article;
 $article->setTitle('Let's learn about persisting');
 EntityManager::persist($article);
@@ -94,11 +92,20 @@ EntityManager::flush();
 Whenever you have changed the state of an Entity (updated, created, removed, ...) you will have to flush the entity manager to persist these changes to the database.
 
 ```php
-<?php
-
 // Flush all changes
 EntityManager::flush();
 
 // Only flush changes of given entity
 EntityManager::flush($article);
 ```
+
+### Removing
+
+An entity can be removed from persistent storage by passing it to the `remove($entity)` method. By applying the remove operation on some entity, that entity becomes REMOVED, which means that its persistent state will be deleted once `flush()` is invoked.
+
+```php
+EntityManager::remove($article);
+EntityManager::flush();
+```
+
+More information about the entity manager: http://doctrine-orm.readthedocs.org/en/latest/reference/working-with-objects.html
