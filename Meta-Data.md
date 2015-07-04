@@ -2,7 +2,7 @@ Because the Entity doesn't extend any smart base class, we will have to tell Doc
 
 ### Annotations
 
-The annotation driver is set as default meta driver. It searches the entities in the `app` folder, but you can change this to whatever folder you like. Annotations means, that you will use docblocks to indicate the column mappings.
+The annotation driver is set as default meta driver. It searches the entities in the `app` folder, but you can change this to whatever folder (or multiple folders) you like. Annotations means, that you will use docblocks to indicate the column mappings.
 
 ```php
 <?php
