@@ -1,0 +1,72 @@
+The Repository Design Pattern, defined by Eric Evens in his Domain Driven Design book, is one of the most useful and most widely applicable design patterns ever invented. It's a place to write collecting logic, build queries, ... Methods can be called `$repository->find(1)` or `$repository->findByName('Patrick')`.
+
+When we bind this concrete repository to an interface, it also makes that we can easily swap the datastorage behind them. It also makes testing easier, because we can easily swap the concrete implementation for a stub.
+
+Given we have a ArticleRepository:
+
+```php
+<?php
+
+interface ArticleRepository
+{
+    public function find($id);
+    public function findByTitle($title);
+}
+```
+
+Now we can make a concrete Doctrine implementation:
+
+```php
+<?php
+
+use Doctrine\ORM\EntityRepository;
+
+class DoctrineArticleRepository extends EntityRepository implements ArticleRepository
+{
+    // EntityRepository already offers methods like find and findBy{Field}
+}
+```
+
+Now we have to bind the concrete implementation to the interface. We can use Laravel's container for that.
+
+In one of your ServiceProviders:
+
+```php
+
+use Doctrine\ORM\Mapping\ClassMetadata;
+
+public function register()
+{
+    $this->app->bind(ArticleRepository::class, function($app) {
+        return new DoctrineArticleRepository(
+            $app['em'],
+            new ClassMetaData(Article::class)
+        );
+    });
+}
+```
+
+Instead your controller, you can now inject your repository interface:
+
+```php
+
+class ExampleController extends Controller
+{
+    protected $repository;
+
+    public function __construct(ArticleRepository $repository)
+    {
+        $this->repository = $repository;
+    }
+
+    public function index()
+    {
+        $articles = $this->repository->findAll();
+    }
+
+}
+```
+
+More about the EntityRepository: http://www.doctrine-project.org/api/orm/2.5/class-Doctrine.ORM.EntityRepository.html
+
+Learning more about the Repository Pattern: http://shawnmc.cool/the-repository-pattern
