@@ -47,7 +47,7 @@ public function register()
 }
 ```
 
-Instead your controller, you can now inject your repository interface:
+Inside your controller, you can now inject your repository interface:
 
 ```php
 
