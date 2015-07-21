@@ -1,4 +1,4 @@
-To create a new configuration file [blade templates](http://laravel.com/docs/master/blade) are used to create php code that is then rendered to a string and written to a file. Templates takes in the original configuration as an array and output sections of the new configuration with the transformed values.
+To create a new configuration file [blade templates](http://laravel.com/docs/master/blade) are used to create php code that is then rendered to a string and written to a file. Templates take in the original configuration as an array and output sections of the new configuration with the transformed values.
 
 To create a template follow the following steps:
 
