@@ -22,3 +22,6 @@
   4. [Table Prefixing](https://github.com/laravel-doctrine/orm/wiki/Table-Prefixing)
   5. [DoctrineExtensions](https://github.com/laravel-doctrine/orm/wiki/DoctrineExtensions)
   6. [Writing your own extensions](https://github.com/laravel-doctrine/orm/wiki/Writing-your-own-extensions)
+5. [Configuration Migration](https://github.com/laravel-doctrine/orm/wiki/Migrating-Configurations)
+  1. [Using the Configuration Migration Command](https://github.com/laravel-doctrine/orm/wiki/Using-the-configuration-migration-command)
+  2. [Writing a template for configurations](https://github.com/laravel-doctrine/orm/wiki/Writing-a-template-for-a-configuration)
