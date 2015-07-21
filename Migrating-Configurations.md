@@ -1,2 +1,2 @@
-* Using the configuration migration command
-* Writing a template for a configuration
+* [Using the configuration migration command](https://github.com/laravel-doctrine/orm/wiki/Using-the-configuration-migration-command)
+* [Writing a template for a configuration](https://github.com/laravel-doctrine/orm/wiki/Writing-a-template-for-a-configuration)
