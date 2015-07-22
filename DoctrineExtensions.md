@@ -1,14 +1,20 @@
-## Doctrine2 behavioral extensions
+## DoctrineExtensions behavioral extensions [Gedmo Extensions](https://packagist.org/packages/gedmo/doctrine-extensions)
 
 Start by requiring the package in your `composer.json` and running `composer update`.
 
 ```
-"gedmo/doctrine-extensions": "~2.4.1"
+"larvel-doctrine/extensions": "@dev"
 ```
 
-Next you will have to enable this package inside the config: set `gedmo_extensions.enabled` to true. 
+Next add the Gedmo Extensions service provider to your `app.php` configuration.
 
-Now you can uncomment every Extension you want to use. Supported by this package are:
+```
+...
+'LaravelDoctrine\ORM\GedmoExtensionsServiceProvider'
+...
+```
+
+Now you can add and use any of the supported extensions in your `doctrine.php` configuration in the `'extensions'` section.
 
 * Timestampable
 * SoftDeleteable
@@ -20,18 +26,16 @@ Now you can uncomment every Extension you want to use. Supported by this package
 * IpTraceable
 * Translatable
 
+Here is an example for implementing the Timestampable extension in your project.
+
+```
+// config/doctrine.php
+
+...
+'extensions' => [
+  LaravelDoctrine\ORM\Extensions\Timestamps\TimestampableExtension::class
+],
+...
+```
+
 You can find more information and documentation over at the package's github: https://github.com/Atlantic18/DoctrineExtensions
-
-## Doctrine2 query/type extensions
-
-Beberlei's extension package adds a lot of query and type extensions to Doctrine. 
-
-Start by requiring the package in your `composer.json` and running `composer update`.
-
-```
-"beberlei/DoctrineExtensions": "^1.0"
-```
-
-Now you can uncomment any `custom_types`, `custom_datetime_functions`, `custom_numeric_functions` or `custom_string_functions` you need.
-
-More info: https://github.com/beberlei/DoctrineExtensions

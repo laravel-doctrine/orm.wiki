@@ -1,15 +1,15 @@
-For Timestamps we are using the DoctrineExtension Timestampable.
+For Timestamps we are using the [DoctrineExtensions Timestampable](https://github.com/Atlantic18/DoctrineExtensions/blob/master/doc/timestampable.md).
 
-Inside the config, you'll have to set `gedmo_extensions.enabled` to `true`. Next you'll have to enable `Brouwers\LaravelDoctrine\Extensions\Timestamps\TimestampableExtension::class` inside the `extensions` array in the config.
+You must setup [Gedmo Extensions] to use this trait.
 
-To make things easier you can import `Brouwers\LaravelDoctrine\Extensions\Timestamps\Timestamps` as trait. This trait will add a `createdAt` en `updatedAt` property and will automatically be set on each persist/flush.
+Once you have the extensions configured you can add the trait to your entity by including the trait or by using the
+Timestampable extension.
 
 ```php
 <?php
 
 use Doctrine\ORM\Mapping as ORM;
-use Gedmo\Mapping\Annotation as Gedmo;
-use Brouwers\LaravelDoctrine\Extensions\Timestamps\Timestamps;
+use LaravelDoctrine\ORM\Extensions\Timestamps\Timestamps;
 
 /**
  * @ORM\Entity
