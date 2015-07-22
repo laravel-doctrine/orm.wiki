@@ -1,6 +1,6 @@
 For Timestamps we are using the [DoctrineExtensions Timestampable](https://github.com/Atlantic18/DoctrineExtensions/blob/master/doc/timestampable.md).
 
-You must setup [Gedmo Extensions] to use this trait.
+First, you must setup [DoctrineExtensions](https://github.com/laravel-doctrine/orm/wiki/DoctrineExtensions) to use this trait.
 
 Once you have the extensions configured you can add the trait to your entity by including the trait or by using the
 Timestampable extension.
