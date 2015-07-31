@@ -1,7 +1,15 @@
 Require this package in your `composer.json` and run `composer update`.
 
 ```php
-"laravel-doctrine/orm": "@dev"
+"require": {
+    "laravel-doctrine/orm": "@dev"
+},
+ "repositories": [
+    {
+      "type": "git",
+      "url": "https://github.com/laravel-doctrine/orm.git"
+    }
+]
 ```
 
 After updating composer, add the ServiceProvider to the providers array in `config/app.php`
