@@ -1,4 +1,4 @@
-The Repository Design Pattern, defined by Eric Evens in his Domain Driven Design book, is one of the most useful and most widely applicable design patterns ever invented. It's a place to write collecting logic, build queries, ... Methods can be called `$repository->find(1)` or `$repository->findByName('Patrick')`.
+The Repository Design Pattern, defined by Eric Evans in his Domain Driven Design book, is one of the most useful and most widely applicable design patterns ever invented. It's a place to write collecting logic, build queries, ... Methods can be called `$repository->find(1)` or `$repository->findByName('Patrick')`.
 
 The easiest way to get a repository is to let the EntityManager generate one for the Entity you want:
 
