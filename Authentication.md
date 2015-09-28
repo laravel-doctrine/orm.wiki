@@ -14,7 +14,7 @@ Your `User` entity has to implement `Illuminate\Contracts\Auth\Authenticatable`.
 <?php
 
 use Doctrine\ORM\Mapping as ORM;
-use Brouwers\LaravelDoctrine\Auth\Authenticatable;
+use LaravelDoctrine\ORM\Auth\Authenticatable;
 use Illuminate\Contracts\Auth\Authenticatable as AuthenticatableContract;
 
 /**
